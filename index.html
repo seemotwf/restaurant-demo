@@ -427,6 +427,11 @@
 
         <!-- Google Maps embed. To change the location, replace the two numbers after q= with your own latitude,longitude -->
         <div class="map-wrap">
+          <!-- shown only if the Google map cannot load (offline, or blocked) -->
+          <div class="map-fallback" aria-hidden="true">
+            <svg><use href="#i-pin"/></svg>
+            <a href="https://www.google.com/maps/search/?api=1&query=Dar+Tikiouine+12+Rue+de+la+Plage+Talborjt+Agadir" target="_blank" rel="noopener">Open in Google Maps</a>
+          </div>
           <iframe
             src="https://maps.google.com/maps?q=30.4204467,-9.6077652&amp;z=16&amp;output=embed"
             title="Map showing Dar Tikiouine on Rue de la Plage, Talborjt, Agadir"
