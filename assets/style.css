@@ -367,3 +367,6 @@ html.js-anim .reveal.is-in{opacity:1;transform:none}
 @media (max-width:760px){
   .sec-head .rating-band{margin-top:14px}
 }
+
+/* the map card must sit above the map iframe (iframes paint over plain siblings) */
+.map-wrap .map-card{z-index:2}
