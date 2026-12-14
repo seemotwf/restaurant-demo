@@ -100,4 +100,42 @@
   /* ---------- 5. Footer year ---------- */
   var yearEl = document.getElementById('year');
   if (yearEl) { yearEl.textContent = new Date().getFullYear(); }
+
+  /* ---------- 6. Portfolio demo markings ---------- */
+  // Keep the fixed "Portfolio concept" bar's real height in a CSS variable,
+  // so the navbar and the hero always sit below it (the bar wraps on phones).
+  var demoBar = document.getElementById('demoBar');
+  function measureDemoBar() {
+    if (!demoBar) { return; }
+    document.documentElement.style.setProperty('--demo-h', demoBar.offsetHeight + 'px');
+  }
+  measureDemoBar();
+  window.addEventListener('resize', measureDemoBar);
+  if (demoBar && window.ResizeObserver) { new ResizeObserver(measureDemoBar).observe(demoBar); }
+
+  // The booking buttons open a small in-page note instead of a real WhatsApp
+  // number: this demo is not a real restaurant, so there is nobody to message.
+  var demoNote = document.getElementById('demo-note');
+  if (demoNote) {
+    var openNote = function (event) {
+      event.preventDefault();
+      demoNote.setAttribute('data-open', 'true');
+      demoNote.setAttribute('aria-hidden', 'false');
+      var closeBtn = demoNote.querySelector('[data-demo-close]');
+      if (closeBtn) { closeBtn.focus(); }
+    };
+    var closeNote = function () {
+      demoNote.setAttribute('data-open', 'false');
+      demoNote.setAttribute('aria-hidden', 'true');
+    };
+    document.querySelectorAll('[data-demo-note]').forEach(function (el) {
+      el.addEventListener('click', openNote);
+    });
+    demoNote.addEventListener('click', function (event) {
+      if (event.target === demoNote || event.target.closest('[data-demo-close]')) { closeNote(); }
+    });
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' && demoNote.getAttribute('data-open') === 'true') { closeNote(); }
+    });
+  }
 })();

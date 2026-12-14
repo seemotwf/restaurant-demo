@@ -317,3 +317,53 @@ html.js-anim .reveal.is-in{opacity:1;transform:none}
   .reveal{opacity:1;transform:none;transition:none}
   .btn:hover,.dish:hover img{transform:none}
 }
+
+/* ============================================================
+   PORTFOLIO CONCEPT MARKINGS
+   The page is a design demo, not a real restaurant. These styles
+   cover the top bar, the sample-content notes and the demo note
+   that the booking buttons open.
+   ============================================================ */
+
+/* top bar: fixed above the navbar */
+.demo-bar{position:fixed;top:0;left:0;right:0;z-index:75;background:var(--orange);color:#0a0a0a;text-align:center;font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;line-height:1.4;padding:9px var(--pad)}
+.demo-bar b{font-weight:800}
+.nav{top:var(--demo-h,40px)}
+.hero__inner{padding-top:calc(150px + var(--demo-h,40px))}
+@media (max-width:760px){
+  .demo-bar{font-size:10.5px;letter-spacing:.1em;padding:8px 16px}
+  .demo-bar__long{display:none}
+  .hero__inner{padding-top:calc(118px + var(--demo-h,40px))}
+}
+
+/* sample-content note above the reviews */
+.sample-note{margin:20px 0 28px;max-width:64ch;font-size:13.5px;line-height:1.65;color:var(--muted);border-left:2px solid var(--orange);padding-left:14px}
+
+/* small "placeholder" pills on the contact details */
+.placeholder-tag{display:inline-block;margin-left:6px;font-size:9.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:rgba(247,242,232,.6);border:1px solid rgba(247,242,232,.28);border-radius:999px;padding:3px 8px;vertical-align:2px}
+
+/* label on the map card */
+.map-card .map-card__note{margin-top:7px;font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--orange)}
+
+/* demo note opened by the booking buttons */
+.demo-note{position:fixed;inset:0;z-index:90;display:flex;align-items:center;justify-content:center;padding:var(--pad);background:rgba(7,7,7,.74);backdrop-filter:blur(6px);opacity:0;visibility:hidden;transition:opacity .25s ease,visibility .25s ease}
+.demo-note[data-open="true"]{opacity:1;visibility:visible}
+.demo-note__card{width:100%;max-width:440px;background:var(--cream);color:var(--ink);border-radius:var(--r);padding:26px 24px 22px;box-shadow:0 30px 70px -30px rgba(0,0,0,.75);transform:translateY(12px);transition:transform .25s ease}
+.demo-note[data-open="true"] .demo-note__card{transform:none}
+.demo-note__card .eyebrow{color:var(--orange-deep);margin-bottom:0}
+.demo-note__text{margin:12px 0 20px;font-size:16.5px;line-height:1.55}
+.demo-note__card .btn{width:100%;justify-content:center}
+
+/* "(sample)" marker inside the hero rating line */
+.ph-inline{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:rgba(247,242,232,.55)}
+
+@media (max-width:760px){
+  /* keep the "Sample rating" label on one line in the hero facts */
+  .hero__facts .fact dt{white-space:nowrap}
+}
+
+/* rating band inside the reviews heading */
+.sec-head .rating-band{margin:0}
+@media (max-width:760px){
+  .sec-head .rating-band{margin-top:14px}
+}

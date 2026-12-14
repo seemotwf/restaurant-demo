@@ -3,6 +3,23 @@
 A single-page restaurant site: hero, menu with prices, WhatsApp booking, Google Maps, reviews,
 opening hours and footer. Black + orange, built to look good on a phone first.
 
+**This copy is a portfolio concept, not a real restaurant.** Dar Tikiouine, its address, phone,
+reviews and 4.8 rating are invented. So that nobody mistakes the demo for a real business or
+messages a stranger, the page carries a "Portfolio concept" bar at the top, the reviews and rating
+are labelled as sample content, the map is marked illustrative, the contact details carry
+placeholder pills, and the booking buttons open a short in-page note instead of a WhatsApp chat.
+
+## Putting it on a real restaurant's site
+
+1. Delete the `<div class="demo-bar">` block in `index.html` (top of `<body>`).
+2. Delete the `<div class="demo-note">` block near the bottom of `index.html`.
+3. Replace the sample reviews, the rating line and the "sample" note above the reviews with the
+   restaurant's own reviews, and remove the placeholder pills.
+4. Point every `href="#demo-note" data-demo-note` link at the restaurant's real
+   `https://wa.me/<their number>?text=...` link, and delete the `data-demo-note` attribute.
+5. Swap the map coordinates in the iframe and the "Get directions" link for the real location,
+   and remove the "Illustrative map" label.
+
 ## Files
 
 ```
