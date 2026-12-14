@@ -11,13 +11,21 @@
   // can start hidden. Without JS the page is fully visible.
   document.documentElement.classList.add('js-anim');
 
-  /* ---------- 1. Sticky navigation background ---------- */
+  /* ---------- 1. Sticky navigation background + floating button ---------- */
   var nav = document.getElementById('nav');
+  var hero = document.querySelector('.hero');
+  var waFloat = document.querySelector('.wa-float');
   function onScroll() {
     if (window.scrollY > 40) {
       nav.classList.add('nav--solid');
     } else {
       nav.classList.remove('nav--solid');
+    }
+    // The round WhatsApp button only appears once the hero is mostly
+    // scrolled past, so it never covers the hero text or the rating row.
+    if (waFloat) {
+      var limit = (hero ? hero.offsetHeight : 600) * 0.7;
+      waFloat.classList.toggle('is-visible', window.scrollY > limit);
     }
   }
   window.addEventListener('scroll', onScroll, { passive: true });

@@ -251,7 +251,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .footer__bottom a:hover{color:#fff}
 
 /* ---------- floating whatsapp ---------- */
-.wa-float{position:fixed;right:18px;bottom:18px;z-index:50;width:58px;height:58px;border-radius:50%;background:#25d366;color:#fff;display:none;place-items:center;box-shadow:0 14px 32px -10px rgba(0,0,0,.6);text-decoration:none;transition:transform .25s ease}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:50;width:58px;height:58px;border-radius:50%;background:#25d366;color:#fff;display:none;place-items:center;box-shadow:0 14px 32px -10px rgba(0,0,0,.6);text-decoration:none;opacity:0;visibility:hidden;transition:transform .25s ease,opacity .3s ease,visibility .3s ease}
+.wa-float.is-visible{opacity:1;visibility:visible}
 .wa-float:hover{transform:scale(1.06)}
 .wa-float svg{width:28px;height:28px}
 
