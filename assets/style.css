@@ -370,3 +370,7 @@ html.js-anim .reveal.is-in{opacity:1;transform:none}
 
 /* the map card must sit above the map iframe (iframes paint over plain siblings) */
 .map-wrap .map-card{z-index:2}
+
+/* placeholder phone numbers are plain text, not callable links */
+.btn--static{cursor:default;pointer-events:none}
+.phone-static{color:var(--cream)}

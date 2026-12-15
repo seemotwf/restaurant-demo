@@ -3,20 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dar Tikiouine — Moroccan tagines in Agadir</title>
+<title>Dar Tikiouine — restaurant landing page concept (demo)</title>
 <meta name="description" content="Portfolio concept demo: a family kitchen in Talborjt, Agadir. Clay-pot tagines on charcoal, saffron from Taliouine, and recipes unchanged since 1987. Book a table on WhatsApp.">
 <meta name="theme-color" content="#070707">
-<meta property="og:title" content="Dar Tikiouine — Moroccan tagines in Agadir">
-<meta property="og:description" content="Slow-cooked tagines, couscous and charcoal grill in the heart of Agadir. Book a table on WhatsApp in under a minute.">
-<meta property="og:type" content="restaurant">
+<meta property="og:title" content="Dar Tikiouine — restaurant landing page concept (demo)">
+<meta property="og:description" content="A sample restaurant landing page built as a design demonstration. The restaurant, reviews, prices and contact details are fictional.">
+<meta property="og:type" content="website">
 <meta property="og:image" content="assets/hero-tagine.jpg">
 <link rel="preload" href="assets/fonts/fraunces-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/inter-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23070707'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='17' fill='%23ff6a13' text-anchor='middle'%3ED%3C/text%3E%3C/svg%3E">
-<!-- Structured data: edit the phone, address and hours here as well as in the page body -->
+<!-- Structured data: this page is a design demo, so it describes a portfolio piece,
+     not a real business. Replace it with the client's own Restaurant markup on a live site. -->
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Restaurant","name":"Dar Tikiouine","alternateName":"دار تيكوين","servesCuisine":["Moroccan","North African"],"priceRange":"MAD 25–210","telephone":"+212528823407","address":{"@type":"PostalAddress","streetAddress":"12 Rue de la Plage, Talborjt","addressLocality":"Agadir","postalCode":"80000","addressCountry":"MA"},"openingHours":["Mo-Th 12:00-23:00","Fr-Sa 12:00-00:00","Su 12:00-23:00"]}
+{"@context":"https://schema.org","@type":"WebPage","name":"Dar Tikiouine — restaurant landing page concept","description":"A sample restaurant landing page built as a design demonstration. The restaurant, reviews, prices and contact details are fictional.","inLanguage":"en","genre":"portfolio demo","about":{"@type":"Thing","name":"Restaurant landing page design sample"}}
 </script>
 </head>
 <body>
@@ -420,7 +421,7 @@
           <div class="info-block" style="border-bottom:0">
             <h4>Call or message</h4>
             <p class="addr">
-              <a href="tel:+212528823407">+212 528 82 34 07</a> <span class="placeholder-tag">placeholder</span><br>
+              <span class="phone-static">+212 528 82 34 07</span> <span class="placeholder-tag">placeholder</span><br>
               <a href="#demo-note" data-demo-note>WhatsApp: +212 661 34 77 12</a> <span class="placeholder-tag">placeholder</span>
             </p>
           </div>
@@ -462,7 +463,7 @@
       <p>Send us a message with the date, the time and how many of you. We answer within a few minutes during opening hours.</p>
       <div class="hero__cta">
         <a class="btn btn--primary" href="#demo-note" data-demo-note><svg width="19" height="19" aria-hidden="true"><use href="#i-wa"/></svg> Book on WhatsApp</a>
-        <a class="btn btn--ghost" href="tel:+212528823407"><svg width="18" height="18" aria-hidden="true"><use href="#i-phone"/></svg> +212 528 82 34 07</a>
+        <span class="btn btn--ghost btn--static"><svg width="18" height="18" aria-hidden="true"><use href="#i-phone"/></svg> +212 528 82 34 07 &middot; placeholder</span>
       </div>
     </div>
   </section>
@@ -493,7 +494,7 @@
         <div class="footer__col">
           <h5>Contact</h5>
           <a href="#demo-note" data-demo-note>WhatsApp</a>
-          <a href="tel:+212528823407">+212 528 82 34 07</a>
+          <span>+212 528 82 34 07 (placeholder)</span>
           <a href="https://www.google.com/maps/search/?api=1&query=Dar+Tikiouine+12+Rue+de+la+Plage+Talborjt+Agadir" target="_blank" rel="noopener">Find us on Maps</a>
         </div>
         <div class="footer__col">
